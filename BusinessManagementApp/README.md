@@ -114,14 +114,3 @@ Use these to login as Admin and manage the application.
   Change `server.port` in `application.properties` or free the port.  
 - **Application not starting?**  
   Check Maven dependencies and Java version compatibility.  
-
----
-
-## 🔗 Author  
-📧 **Mihir Lohakare** – [mihirlohakare@gmail.com](mailto:mihirlohakare@gmail.com)  
-
----
-
-## License  
-This project is licensed under the [MIT License](LICENSE).  
-```
